@@ -18,8 +18,8 @@ Farmers face several challenges that affect agricultural productivity:
 - **Crop Diseases:** Identifying diseases early can be difficult, leading to delayed treatment and potential crop losses.
 - **Limited Expertise:** Access to agricultural specialists is not always readily available.
 - **Unpredictable Weather:** Changes in temperature, humidity, and rainfall can significantly affect crop health.
-- **Limited technologies access** Some farmers may not have access to smartphones , reliable internet or the digial skill required to use an AI application
-- **Nepal's geographical differences** Nepal has very different geographical conditions across the Terai, Hills, and Mountains.
+- **Limited technologies access:** Some farmers may not have access to smartphones , reliable internet or the digial skill required to use an AI application
+- **Nepal's geographical differences:** Nepal has very different geographical conditions across the Terai, Hills, and Mountains.
 ## Our Solution
 
 GreenBox brings these capabilities together into one platform.
@@ -40,10 +40,8 @@ The system follows three core principles:
 - Display prediction confidence and disease information.
 
 ### 2. Weather Monitoring
-- Location-based weather information.
+- Location-based weather and rainfall information.
 - Temperature and humidity monitoring.
-- Rainfall and weather forecasts.
-- Environmental information relevant to agricultural planning.
 
 ### 3. Agricultural Recommendations
 - Disease-specific management guidance.
@@ -101,6 +99,7 @@ GreenBox uses a modular architecture in which each component handles a specific 
 | SQLite | Database |
 | Open-Meteo API | Weather information |
 | Git & GitHub | Version control |
+| Gemini | Backend |
 
 ## AI and Computer Vision
 
@@ -119,11 +118,11 @@ Initial crop coverage may include:
 
 The model will require testing with real-world agricultural images to evaluate its reliability outside controlled environments.
 
-## Recommendation Engine
-
-One of GreenBox's key components is its recommendation engine.
-
-Rather than displaying disease predictions and weather information separately, the system aims to combine them to provide more meaningful# GreenBox
-
-
-
+## Conclusion
+Climate change is creating significant challenges for agriculture in Nepal, affecting water availability, crop productivity, planting seasons, and farmers' livelihoods. **krishi vision** aims to address these challenges by using artificial intelligence to provide climate-based agricultural recommendations.
+### **Group Members**
+- Shrayas Maharjan (**Leader**)
+- Aayan Maharjan (**Coder**)
+- Deepit Wagle (**Researcher**)
+- Rijan Shrestha (**Presenter**)
+                                                  **THANK YOUU !!**
