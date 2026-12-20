@@ -18,8 +18,8 @@ Farmers face several challenges that affect agricultural productivity:
 - **Crop Diseases:** Identifying diseases early can be difficult, leading to delayed treatment and potential crop losses.
 - **Limited Expertise:** Access to agricultural specialists is not always readily available.
 - **Unpredictable Weather:** Changes in temperature, humidity, and rainfall can significantly affect crop health.
-- **Fragmented Information:** Agricultural and environmental information is often scattered across different platforms.
-
+- **Limited technologies access** Some farmers may not have access to smartphones , reliable internet or the digial skill required to use an AI application
+- **Nepal's geographical differences** Nepal has very different geographical conditions across the Terai, Hills, and Mountains.
 ## Our Solution
 
 GreenBox brings these capabilities together into one platform.
@@ -31,7 +31,6 @@ The system follows three core principles:
 1. **Detect:** Identify potential crop diseases using computer vision.
 2. **Analyse:** Understand environmental conditions using weather data.
 3. **Recommend:** Provide contextual agricultural guidance based on the collected information.
-
 ## Core Features
 
 ### 1. AI-Based Disease Detection
