@@ -1,5 +1,5 @@
 # GreenBox
-### AI-Powered Crop Health Monitoring and Agricultural Intelligence Platform
+### Predictive regional harvest warnings and smart crop advisory.
 
 **Smart Agriculture. Smarter Decisions. Healthier Crops.**
 
