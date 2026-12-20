@@ -1,4 +1,4 @@
-## **Team name** : GreenBox
+# **Team name** : GreenBox
 # Project Name : krishivision 
 ### Predictive regional harvest warnings and smart crop advisory.
 
