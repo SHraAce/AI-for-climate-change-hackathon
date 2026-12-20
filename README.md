@@ -125,9 +125,6 @@ The model will require testing with real-world agricultural images to evaluate i
 One of GreenBox's key components is its recommendation engine.
 
 Rather than displaying disease predictions and weather information separately, the system aims to combine them to provide more meaningful# GreenBox
-### AI-Powered Crop Health Monitoring and Agricultural Intelligence Platform
-
-**Smart Agriculture. Smarter Decisions. Healthier Crops.**
 
 
 
