@@ -107,7 +107,7 @@ GreenBox will initially use Convolutional Neural Networks (CNNs) for crop diseas
 
 MobileNetV2 is a potential model architecture due to its computational efficiency and suitability for image classification.
 
-The initial model will be trained using publicly available agricultural datasets, such as PlantVillage.
+The initial model will be trained using publicly available agricultural datasets, such as MoALD , NARC DSM
 
 Initial crop coverage may include:
 
