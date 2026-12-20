@@ -129,33 +129,5 @@ Rather than displaying disease predictions and weather information separately, t
 
 **Smart Agriculture. Smarter Decisions. Healthier Crops.**
 
-## Overview
-
-GreenBox is an AI-powered agricultural platform designed to help farmers identify crop diseases, monitor environmental conditions, and make informed farming decisions.
-
-By combining computer vision, machine learning, and real-time weather information, GreenBox aims to provide farmers with a centralised platform for understanding crop health and potential agricultural risks.
-
-Our goal is to make agricultural intelligence more accessible, particularly to small-scale farmers in Nepal.
-
-## The Problem
-
-Farmers face several challenges that affect agricultural productivity:
-
-- **Crop Diseases:** Identifying diseases early can be difficult, leading to delayed treatment and potential crop losses.
-- **Limited Expertise:** Access to agricultural specialists is not always readily available.
-- **Unpredictable Weather:** Changes in temperature, humidity, and rainfall can significantly affect crop health.
-- **Fragmented Information:** Agricultural and environmental information is often scattered across different platforms.
-
-## Our Solution
-
-GreenBox brings these capabilities together into one platform.
-
-Farmers can upload images of their crops, allowing an AI model to identify potential diseases. The platform also retrieves environmental information based on their location and combines the available data to provide relevant agricultural recommendations.
-
-The system follows three core principles:
-
-1. **Detect:** Identify potential crop diseases using computer vision.
-2. **Analyse:** Understand environmental conditions using weather data.
-3. **Recommend:** Provide contextual agricultural guidance based on the collected information.
 
 
