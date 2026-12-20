@@ -1,4 +1,5 @@
-# GreenBox
+# **Team name** : GreenBox
+# Project Name : krishivision 
 ### Predictive regional harvest warnings and smart crop advisory.
 
 **Smart Agriculture. Smarter Decisions. Healthier Crops.**
@@ -89,6 +90,12 @@ Initial crop coverage may include:
 - Maize
 
 The model will require testing with real-world agricultural images to evaluate its reliability outside controlled environments.
+## Data sources
+1.**Open-Meteo** — ClimatePredict AI 
+2.**Department of Hydrology and Meteorology (DHM), Nepal** — Local weather validation
+3.**NASA POWER**
+4.Ministry of Agriculture and Livestock Development, Nepal
+
 
 ## Conclusion
 Climate change is creating significant challenges for agriculture in Nepal, affecting water availability, crop productivity, planting seasons, and farmers' livelihoods. **krishi vision** aims to address these challenges by using artificial intelligence to provide climate-based agricultural recommendations.
