@@ -56,34 +56,6 @@ The system follows three core principles:
 - Weather information.
 - Previous analysis records.
 
-## Technical Architecture
-
-GreenBox uses a modular architecture in which each component handles a specific responsibility.
-
-```text
-              FARMER
-                 |
-                 v
-          FRONTEND (React)
-                 |
-                 v
-          BACKEND (FastAPI)
-                 |
-       +---------+---------+
-       |         |         |
-       v         v         v
-    AI MODEL   WEATHER   DATABASE
-       |         API
-       |         |
-       +----+----+
-            |
-            v
-    RECOMMENDATION ENGINE
-            |
-            v
-      RESULTS DASHBOARD
-```
-
 ### Technology Stack
 
 | Technology | Purpose |
@@ -122,7 +94,7 @@ The model will require testing with real-world agricultural images to evaluate i
 Climate change is creating significant challenges for agriculture in Nepal, affecting water availability, crop productivity, planting seasons, and farmers' livelihoods. **krishi vision** aims to address these challenges by using artificial intelligence to provide climate-based agricultural recommendations.
 ### **Group Members**
 - Shrayas Maharjan (**Leader**)
-- Aayan Maharjan (**Coder**)
-- Deepit Wagle (**Researcher**)
-- Rijan Shrestha (**Presenter**)
+- Aayan Maharjan 
+- Deepit Wagle 
+- Rijan Shrestha
 ###                                                    **THANK YOUU !!**
